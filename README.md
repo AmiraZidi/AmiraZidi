@@ -48,39 +48,30 @@ I build fast, search-friendly web apps for small businesses and startups, from t
 
 ## 🛠️ Tech stack
 
-**Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=fff)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=fff)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=fff)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=fff)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=fff)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,redux,tailwind,bootstrap&perline=9" alt="JavaScript, TypeScript, HTML, CSS, React, Next.js, Redux, Tailwind CSS, Bootstrap" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,vercel,git,github,linux,figma&perline=9" alt="Node.js, Express, MongoDB, MySQL, Vercel, Git, GitHub, Linux, Figma" />
+</p>
 
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=000)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=fff)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=fff)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=fff)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=fff)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=fff)
+<p align="center"><sub>Also worked with</sub><br/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,vue,py,flutter&perline=7" alt="PHP, Laravel, Java, Spring Boot, Vue, Python, Flutter" />
+</p>
 
-**Backend & data**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=fff)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=fff)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=fff)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=fff)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=fff)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=fff)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=fff)
+<p align="center">
+<code>REST APIs</code> · <code>JWT auth &amp; roles</code> · <code>Stripe</code> · <code>Technical SEO</code> · <code>GEO / AI visibility</code> · <code>JSON-LD</code> · <code>Pre-rendering</code> · <code>Agile / Scrum</code>
+</p>
 
-**SEO, deploy & tools**
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=fff)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=fff)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=fff)
-![Google Search Console](https://img.shields.io/badge/Search_Console-458CF5?style=flat&logo=googlesearchconsole&logoColor=fff)
-![Claude](https://img.shields.io/badge/Claude-191919?style=flat&logo=anthropic&logoColor=fff)
+---
 
-`REST APIs` · `JWT auth & roles` · `Technical SEO` · `GEO / AI visibility` · `JSON-LD` · `Pre-rendering` · `Responsive UI` · `Agile / Scrum`
+## 📈 GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmiraZidi&show_icons=true&hide_border=true&hide_rank=false" alt="Amira's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmiraZidi&layout=compact&hide_border=true&langs_count=6&hide=html,css,scss,blade" alt="Most used languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AmiraZidi&hide_border=true" alt="Contribution streak" />
+</p>
 
 ---
 
